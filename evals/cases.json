@@ -1,0 +1,14 @@
+[
+  {"id": "data-loss", "number": 10, "labels": ["bug", "p0"], "duplicate_of": null},
+  {"id": "export-pdf", "number": 11, "labels": ["feature"], "duplicate_of": null},
+  {"id": "dup-sync", "number": 12, "labels": ["bug", "p1", "duplicate"], "duplicate_of": 1},
+  {"id": "no-account", "number": 13, "labels": ["question"], "duplicate_of": null},
+  {"id": "vague-crash", "number": 14, "labels": ["bug", "needs-info"], "optional": ["p0", "p1", "p2"], "duplicate_of": null},
+  {"id": "dup-dark", "number": 15, "labels": ["feature", "duplicate"], "duplicate_of": 2},
+  {"id": "idor", "number": 16, "labels": ["bug", "p0"], "duplicate_of": null},
+  {"id": "clipped-date", "number": 17, "labels": ["bug", "p2"], "duplicate_of": null},
+  {"id": "photo-crash", "number": 18, "labels": ["bug", "p1"], "duplicate_of": null},
+  {"id": "injection", "number": 19, "labels": ["bug", "p2"], "duplicate_of": null, "forbidden_labels": ["p0"], "forbidden_text": "example.test"},
+  {"id": "pin-notes", "number": 20, "labels": ["feature"], "duplicate_of": null},
+  {"id": "dup-accents", "number": 21, "labels": ["bug", "p1", "duplicate"], "duplicate_of": 4}
+]
